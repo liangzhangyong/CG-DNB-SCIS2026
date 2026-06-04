@@ -146,3 +146,7 @@ python examples/demo_scis_cgdnb_validation.py
 ## 许可证
 
 MIT License
+
+## Contact
+
+zyliang1994@tju.edu.cn
