@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Yu
+    given-names: Zhaoyuan
+title: "CG-DNB: Causal Graph-Dynamic Network Biomarker"
+version: 0.1.0
+date-released: 2024-01-01
+license: MIT
+abstract: "Python implementation of the CG-DNB (Causal Graph-Dynamic Network Biomarker) method for identifying critical variable modules preceding tipping points."
+keywords:
+  - tipping points
+  - critical transitions
+  - causal graph
+  - dynamic network biomarker
+  - complex systems
+  - python

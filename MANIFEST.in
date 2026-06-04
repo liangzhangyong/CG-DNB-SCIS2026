@@ -1,0 +1,12 @@
+include README.md
+include LICENSE
+include CITATION.cff
+include pyproject.toml
+
+recursive-include cgdnb *.py
+recursive-include examples *.py
+
+exclude .gitignore
+exclude .gitattributes
+exclude paper
+# exclude external_libs

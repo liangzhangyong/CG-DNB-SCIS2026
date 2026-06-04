@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cg-dnb"
+version = "0.1.0"
+description = "Python implementation and paper companion code for the CG-DNB method."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [
+  {name = "Zhaoyuan Yu", email = "yuzhaoyuan@njnu.edu.cn"}
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "numpy>=1.20",
+    "pandas>=1.3",
+    "scipy>=1.7",
+    "matplotlib>=3.5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "black",
+    "flake8",
+]
+extras = [
+    "statsmodels",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/your-org/CG-DNB-SCIS2026"
+"Bug Tracker" = "https://github.com/your-org/CG-DNB-SCIS2026/issues"
+
+[tool.setuptools]
+packages = ["cgdnb"]
